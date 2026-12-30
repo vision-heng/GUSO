@@ -32,7 +32,8 @@
 
 
 ## 📥 Data Download
-* To download the dataset, please fill out this [Request Form](https://docs.google.com/forms/d/e/1FAIpQLSdCM2RUllOLOzTVKYcnxwTH9VrQrxtIXhG-YLLciy0reDmSqg/viewform?usp=publish-editor). 
+<!-- * To download the dataset, please fill out this [Request Form](https://docs.google.com/forms/d/e/1FAIpQLSdCM2RUllOLOzTVKYcnxwTH9VrQrxtIXhG-YLLciy0reDmSqg/viewform?usp=publish-editor). -->
+* To download the dataset, please contact us. 
 * Note: Download links (Google Drive and Baidu Netdisk) for the five general scene datasets will be shown immediately after submission.
 ```
 GUSO Dataset
